@@ -1,0 +1,4 @@
+interface:
+  display_name: "跨境电商一键选品"
+  short_description: "美区 TikTok Shop 一键选品"
+  default_prompt: "Use $cross-border-ecom-one-click-pick to find today’s best US TikTok Shop products, generate a three-view image for each one, and package everything into a Markdown report with the image shown before each product’s selling points and prices."
